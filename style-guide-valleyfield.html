@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="fr-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=1440">
+<title>Design system – Destination Valleyfield</title>
+<!-- Police Neulis — kit Adobe Fonts (neulis-neue, neulis-sans, neulis-cursive) -->
+<link rel="stylesheet" href="https://use.typekit.net/fcc0bit.css">
+<!-- Secours hors ligne -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Questrial&display=swap" rel="stylesheet">
+<style>
+:root {
+  --primary: hsl(214 63% 19%);
+  --primary-ultra-light: hsl(214 63% 95%);
+  --primary-light: hsl(214 63% 85%);
+  --primary-semi-light: hsl(214 63% 70%);
+  --primary-semi-dark: hsl(214 63% 35%);
+  --primary-dark: hsl(214 63% 22%);
+  --primary-ultra-dark: hsl(214 63% 10%);
+  --primary-hover: hsl(214 63% 12%);
+  --secondary: hsl(211 55% 48%);
+  --secondary-ultra-light: hsl(211 55% 95%);
+  --secondary-light: hsl(211 55% 85%);
+  --secondary-semi-light: hsl(211 55% 70%);
+  --secondary-semi-dark: hsl(211 55% 35%);
+  --secondary-dark: hsl(211 55% 22%);
+  --secondary-ultra-dark: hsl(211 55% 10%);
+  --secondary-hover: hsl(211 55% 40%);
+  --tertiary: hsl(186 50% 79%);
+  --tertiary-ultra-light: hsl(186 50% 95%);
+  --tertiary-light: hsl(186 50% 85%);
+  --tertiary-semi-light: hsl(186 50% 70%);
+  --tertiary-semi-dark: hsl(186 50% 35%);
+  --tertiary-dark: hsl(186 50% 22%);
+  --tertiary-ultra-dark: hsl(186 50% 10%);
+  --tertiary-hover: hsl(186 50% 71%);
+  --accent: hsl(74 61% 61%);
+  --accent-ultra-light: hsl(74 61% 95%);
+  --accent-light: hsl(74 61% 85%);
+  --accent-semi-light: hsl(74 61% 70%);
+  --accent-semi-dark: hsl(74 61% 35%);
+  --accent-dark: hsl(74 61% 22%);
+  --accent-ultra-dark: hsl(74 61% 10%);
+  --accent-hover: hsl(74 61% 53%);
+  --base: hsl(214 40% 15%);
+  --base-ultra-light: hsl(214 40% 95%);
+  --base-light: hsl(214 40% 85%);
+  --base-semi-light: hsl(214 40% 70%);
+  --base-semi-dark: hsl(214 40% 35%);
+  --base-dark: hsl(214 40% 22%);
+  --base-ultra-dark: hsl(214 40% 10%);
+  --base-hover: hsl(214 40% 9%);
+  --neutral: hsl(212 14% 45%);
+  --neutral-ultra-light: hsl(212 14% 95%);
+  --neutral-light: hsl(212 14% 85%);
+  --neutral-semi-light: hsl(212 14% 70%);
+  --neutral-semi-dark: hsl(212 14% 35%);
+  --neutral-dark: hsl(212 14% 22%);
+  --neutral-ultra-dark: hsl(212 14% 10%);
+  --neutral-hover: hsl(212 14% 37%);
+  --success: hsl(145 55% 40%);
+  --success-ultra-light: hsl(145 55% 95%);
+  --success-light: hsl(145 55% 85%);
+  --success-semi-light: hsl(145 55% 70%);
+  --success-semi-dark: hsl(145 55% 35%);
+  --success-dark: hsl(145 55% 22%);
+  --success-ultra-dark: hsl(145 55% 10%);
+  --success-hover: hsl(145 55% 32%);
+  --warning: hsl(38 95% 55%);
+  --warning-ultra-light: hsl(38 95% 95%);
+  --warning-light: hsl(38 95% 85%);
+  --warning-semi-light: hsl(38 95% 70%);
+  --warning-semi-dark: hsl(38 95% 35%);
+  --warning-dark: hsl(38 95% 22%);
+  --warning-ultra-dark: hsl(38 95% 10%);
+  --warning-hover: hsl(38 95% 47%);
+  --danger: hsl(359 85% 59%);
+  --danger-ultra-light: hsl(359 85% 95%);
+  --danger-light: hsl(359 85% 85%);
+  --danger-semi-light: hsl(359 85% 70%);
+  --danger-semi-dark: hsl(359 85% 35%);
+  --danger-dark: hsl(359 85% 22%);
+  --danger-ultra-dark: hsl(359 85% 10%);
+  --danger-hover: hsl(359 85% 51%);
+  --info: hsl(196 72% 47%);
+  --info-ultra-light: hsl(196 72% 95%);
+  --info-light: hsl(196 72% 85%);
+  --info-semi-light: hsl(196 72% 70%);
+  --info-semi-dark: hsl(196 72% 35%);
+  --info-dark: hsl(196 72% 22%);
+  --info-ultra-dark: hsl(196 72% 10%);
+  --info-hover: hsl(196 72% 39%);
+  --white: hsl(0 0% 100%);
+  --black: hsl(0 0% 0%);
+  --border-strong: var(--neutral-light);
+  --heading-font: "neulis-neue", "Century Gothic", CenturyGothic, AppleGothic, "Questrial", sans-serif;
+  --text-font: "neulis-sans", "Century Gothic", CenturyGothic, AppleGothic, "Questrial", sans-serif;
+  --cursive-font: "neulis-cursive", "neulis-neue", "Century Gothic", "Questrial", cursive;
+  --box-shadow-m: 0 1px 2px hsl(214 40% 15% / 0.06), 0 2px 6px hsl(214 40% 15% / 0.09);
+  --box-shadow-l: 0 4px 8px -2px hsl(214 40% 15% / 0.08), 0 12px 24px -6px hsl(214 40% 15% / 0.14);
+  --box-shadow-xl: 0 8px 16px -4px hsl(214 40% 15% / 0.10), 0 24px 48px -12px hsl(214 40% 15% / 0.20);
+  --radius-xs: 0.25rem; --radius-s: 0.375rem; --radius-m: 0.5625rem; --radius-l: 0.875rem;
+  --radius-xl: 1.25rem; --radius-xxl: 1.875rem; --radius-circle: 50%;
+  --space-xs: 0.8331rem; --space-s: 1.25rem; --space-m: 1.875rem; --space-l: 2.8125rem;
+  --space-xl: 4.2188rem; --space-xxl: 6.3281rem;
+}
+html { font-size: 100%; }
+* { box-sizing: border-box; }
+body { margin:0; background:hsl(205 35% 95%); font-family:var(--text-font); color:var(--base); font-size:1.125rem; font-weight:300; }
+.frame { width:1440px; margin:0 auto 80px; background:var(--white); padding:96px 120px; position:relative; }
+.frame:first-child { margin-top:80px; }
+h1.page, h2.sec, .cname, .page-hero h1, .tsample { font-family:var(--heading-font); }
+h1.page { font-size:3.5rem; line-height:1.0; margin:0 0 16px; font-weight:700; letter-spacing:-0.01em; color:var(--primary); }
+.intro { max-width:760px; color:var(--neutral); line-height:1.5; margin:0 0 64px; font-size:1.1875rem; }
+h2.sec { font-size:2.25rem; margin:72px 0 32px; padding-top:32px; border-top:1px solid var(--neutral-ultra-light); font-weight:700; color:var(--primary); }
+.facts { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; margin-bottom:48px; }
+.fact { background:var(--tertiary-ultra-light); border-radius:var(--radius-m); padding:24px; }
+.fact small { display:block; color:var(--secondary); font-size:0.8125rem; margin-bottom:6px; text-transform:uppercase; letter-spacing:.05em; font-weight:500; }
+.fact b { font-size:1.25rem; font-family:var(--heading-font); color:var(--primary); }
+.families { display:flex; flex-direction:column; }
+.fam { margin-bottom:28px; }
+.fam-name { font-family:var(--text-font); font-size:0.875rem; font-weight:700; color:var(--primary); text-transform:uppercase; letter-spacing:.06em; margin-bottom:10px; }
+.fam-name span { color:var(--neutral); font-weight:500; letter-spacing:0; text-transform:none; font-size:0.8125rem; }
+.pangram { background:var(--neutral-ultra-light); border-radius:var(--radius-m); padding:28px 36px; font-size:1.625rem; line-height:1.4; color:var(--base); }
+.pangram .up { text-transform:uppercase; }
+.trow { display:grid; grid-template-columns:360px 1fr; gap:40px; align-items:center; padding:24px 0; border-bottom:1px solid var(--neutral-ultra-light); }
+.tmeta { display:flex; flex-direction:column; gap:4px; font-size:0.8125rem; color:var(--neutral); font-family:var(--text-font); }
+.tmeta b { color:var(--base); font-size:0.875rem; }
+.matrix { display:grid; grid-template-columns:repeat(6,1fr); gap:24px 16px; }
+.mcell small { color:var(--neutral); font-size:0.75rem; }
+.cgrid { display:grid; grid-template-columns:1fr 1fr; gap:32px; }
+.ccard { border-radius:var(--radius-l); overflow:hidden; border:1px solid var(--neutral-ultra-light); }
+.cbase { padding:28px; min-height:150px; display:flex; flex-direction:column; gap:6px; }
+.cname { font-size:1.5rem; font-weight:700; }
+.cvar { font-size:0.875rem; opacity:.85; font-family:var(--text-font); }
+.cval { font-size:0.8125rem; margin-top:auto; font-family:var(--text-font); font-variant-numeric:tabular-nums; }
+.shades { display:grid; grid-template-columns:repeat(7,1fr); }
+.shade { padding:14px 10px; min-height:84px; display:flex; flex-direction:column; justify-content:space-between; font-size:0.75rem; }
+.shade span { font-weight:600; }
+.shade small { font-size:0.6875rem; opacity:.9; font-variant-numeric:tabular-nums; }
+.bw { display:grid; grid-template-columns:1fr 1fr; gap:32px; margin-top:32px; }
+.bwc { border-radius:var(--radius-l); padding:28px; min-height:120px; border:1px solid var(--neutral-ultra-light); display:flex; flex-direction:column; gap:6px; }
+.srow { display:flex; align-items:center; gap:32px; padding:16px 0; border-bottom:1px solid var(--neutral-ultra-light); }
+.srow > div:last-child { display:flex; flex-direction:column; gap:4px; }
+.srow span, .shcard span, .rcell span { color:var(--neutral); font-size:0.8125rem; }
+.sbar { background:var(--secondary-light); border:1px solid var(--secondary-semi-light); flex:none; }
+.shgrid { display:grid; grid-template-columns:repeat(3,1fr); gap:48px; padding:16px; }
+.shcard { background:var(--white); border-radius:var(--radius-m); height:200px; padding:28px; display:flex; flex-direction:column; justify-content:flex-end; gap:4px; box-shadow:var(--box-shadow-m); }
+.rgrid { display:grid; grid-template-columns:repeat(7,1fr); gap:24px; }
+.rcell { display:flex; flex-direction:column; gap:6px; }
+.rbox { width:120px; height:120px; background:var(--tertiary-ultra-light); border:2px solid var(--secondary); margin-bottom:8px; }
+/* UI */
+.ui-grid { display:grid; grid-template-columns:1fr 1fr; gap:48px; }
+.btn { font-family:var(--text-font); font-size:1rem; font-weight:600; border-radius:var(--radius-s); padding:12px 26px; border:2px solid transparent; cursor:pointer; display:inline-flex; align-items:center; gap:8px; }
+.btn-primary { background:var(--primary); color:#fff; }
+.btn-primary:hover { background:var(--primary-hover); }
+.btn-secondary { background:var(--secondary); color:#fff; }
+.btn-secondary:hover { background:var(--secondary-hover); }
+.btn-tertiary { background:var(--tertiary); color:var(--primary); }
+.btn-outline { background:transparent; color:var(--secondary); border-color:var(--secondary); }
+.btn-ghost { background:var(--secondary-ultra-light); color:var(--secondary-dark); }
+.btnrow { display:flex; gap:16px; flex-wrap:wrap; align-items:center; margin-bottom:28px; }
+.field { margin-bottom:20px; }
+.field label { display:block; font-size:0.875rem; font-weight:600; margin-bottom:6px; }
+.field input, .field select, .field textarea { width:100%; font-family:var(--text-font); font-size:1rem; padding:12px 14px; border:1px solid var(--border-strong); border-radius:var(--radius-s); background:var(--white); color:var(--base); }
+.field input:focus, .field select:focus, .field textarea:focus { outline:3px solid var(--secondary-semi-light); border-color:var(--secondary); }
+.card { border:1px solid var(--neutral-ultra-light); border-radius:var(--radius-l); overflow:hidden; box-shadow:var(--box-shadow-m); background:var(--white); }
+.card .ch { height:150px; background:linear-gradient(135deg,var(--secondary),var(--primary)); position:relative; }
+.card .ch .wv { position:absolute; left:0; right:0; bottom:-1px; color:var(--white); height:28px; width:100%; }
+.card .cbody { padding:24px; }
+.card h4 { font-family:var(--heading-font); font-size:1.375rem; margin:0 0 8px; color:var(--primary); }
+.card p { color:var(--neutral); line-height:1.5; margin:0 0 16px; }
+.alerts { display:grid; gap:16px; margin-top:28px; }
+.alert { padding:16px 20px; border-radius:var(--radius-s); font-size:0.9375rem; border-left:5px solid; }
+.a-success { background:var(--success-ultra-light); border-color:var(--success); color:var(--success-dark); }
+.a-warning { background:var(--warning-ultra-light); border-color:var(--warning); color:var(--warning-dark); }
+.a-danger  { background:var(--danger-ultra-light);  border-color:var(--danger);  color:var(--danger-dark); }
+.a-info    { background:var(--info-ultra-light);    border-color:var(--info);    color:var(--info-dark); }
+.badge { display:inline-block; font-size:0.75rem; font-weight:600; padding:4px 12px; border-radius:var(--radius-circle); }
+/* Homepage mockup */
+.hp { font-family:var(--text-font); }
+.hp-nav { display:flex; align-items:center; justify-content:space-between; padding:22px 64px; background:var(--white); border-bottom:1px solid var(--neutral-ultra-light); }
+.hp-logo { font-family:var(--heading-font); font-size:1.375rem; font-weight:700; color:var(--primary); letter-spacing:.01em; }
+.hp-logo span { color:var(--secondary); }
+.hp-nav nav { display:flex; gap:32px; align-items:center; font-size:0.9375rem; font-weight:500; }
+.hp-nav nav a { color:var(--base); text-decoration:none; }
+.hp-pill { background:var(--secondary); color:#fff; padding:9px 18px; border-radius:var(--radius-s); font-weight:600; }
+.hp-hero { position:relative; display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:center; background:var(--primary); padding:84px 64px 110px; color:#fff; }
+.hp-hero h1 { font-family:var(--heading-font); font-size:3.5rem; line-height:1.0; margin:0 0 20px; font-weight:700; }
+.hp-hero h1 em { font-family:var(--cursive-font); font-style:normal; color:var(--tertiary); }
+.hp-hero p { font-size:1.125rem; line-height:1.5; max-width:46ch; opacity:.92; margin:0 0 28px; font-weight:300; }
+.hp-ph { background:rgba(255,255,255,.14); border:1px solid rgba(255,255,255,.22); border-radius:var(--radius-m); aspect-ratio:4/3; display:flex; align-items:center; justify-content:center; color:rgba(255,255,255,.55); font-size:0.9375rem; }
+.hp-hero .wv { position:absolute; left:0; right:0; bottom:-2px; color:var(--white); height:70px; width:100%; }
+.hp-links { background:var(--secondary); color:#fff; padding:72px 64px; }
+.hp-links .lead small { text-transform:uppercase; letter-spacing:.08em; font-size:0.8125rem; opacity:.85; font-weight:500; }
+.hp-links .lead h2 { font-family:var(--heading-font); font-size:2.25rem; margin:6px 0 10px; font-weight:700; }
+.hp-links .lead p { opacity:.9; margin:0 0 48px; font-size:1rem; }
+.hp-cards { display:grid; grid-template-columns:repeat(4,1fr); gap:40px; }
+.hp-card .ic { width:44px; height:44px; border:2px solid rgba(255,255,255,.6); border-radius:var(--radius-s); margin-bottom:18px; display:flex; align-items:center; justify-content:center; font-size:1.25rem; }
+.hp-card h3 { font-family:var(--heading-font); font-size:1.3125rem; margin:0 0 8px; font-weight:700; }
+.hp-card p { font-size:0.875rem; opacity:.85; line-height:1.45; margin:0; font-weight:300; }
+.hp-strip { display:flex; gap:20px; padding:36px 64px; background:var(--tertiary); align-items:center; justify-content:center; }
+.hp-strip span { color:var(--primary); font-weight:600; }
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="vague" viewBox="0 0 910 160" preserveAspectRatio="none"><path fill="currentColor" d="M910,26.12c-78.38,15.41-132.79-42.78-182.45-21.3-58.11,25.14-123.43,44.2-228.78,18.45-123.89-30.28-193.36-10.78-235.37,4.99-42.01,15.77-40.99-10.43-79.48-20.7C150.99-1.23,85.69,42.59,0,28.41V160h910V26.12Z"/></symbol>
+</svg>
+
+<!-- ===== Typographie ===== -->
+<section class="frame" id="typography">
+<h1 class="page">Design system</h1><p class="intro">Système de design de Destination Valleyfield, décliné sur le système AutomaticCSS : couleurs en HSL, racine 100 % (1rem = 16px), taille de texte de base 18px, variables nommées par rôle. Titres en Neulis Neue, texte en Neulis Sans, accents en Neulis Cursive.</p>
+<h2 class="sec" style="margin-top:0;border:0;padding:0">Typographie</h2>
+<div class="facts">
+<div class="fact"><small>Taille de texte de base</small><b>18px</b></div>
+<div class="fact"><small>Échelle desktop</small><b>Perfect fourth (1.333)</b></div>
+<div class="fact"><small>Échelle mobile</small><b>Minor third (1.200)</b></div>
+<div class="fact"><small>Taille racine</small><b>100 % | 1rem = 16px</b></div>
+<div class="fact"><small>Police titres</small><b>Neulis Neue</b></div>
+<div class="fact"><small>Police texte</small><b>Neulis Sans</b></div>
+<div class="fact"><small>Police accent</small><b>Neulis Cursive</b></div>
+</div>
+<h2 class="sec">Familles typographiques</h2>
+<div class="families"><div class="fam"><div class="fam-name">Neulis Neue <span>· Titres</span></div><div class="pangram" style="font-family:var(--heading-font)"><div class="up">The quick brown fox jumps over the lazy dog</div><div>The quick brown fox jumps over the lazy dog</div><div>1234567890!@#$%^&amp;*()</div></div></div><div class="fam"><div class="fam-name">Neulis Sans <span>· Texte courant</span></div><div class="pangram" style="font-family:var(--text-font)"><div class="up">The quick brown fox jumps over the lazy dog</div><div>The quick brown fox jumps over the lazy dog</div><div>1234567890!@#$%^&amp;*()</div></div></div><div class="fam"><div class="fam-name">Neulis Cursive <span>· Accent</span></div><div class="pangram" style="font-family:var(--cursive-font)"><div class="up">The quick brown fox jumps over the lazy dog</div><div>The quick brown fox jumps over the lazy dog</div><div>1234567890!@#$%^&amp;*()</div></div></div></div>
+<h2 class="sec">Titres (Neulis Neue)</h2>
+<div class="trow"><div class="tmeta"><b>2.667rem · Line height 1.1</b><span>Mobile 1.944rem · var(--text-xxl) / var(--h1)</span></div><div class="tsample" style="font-size:2.667rem;line-height:1.1;font-weight:700">Découvrez Salaberry-de-Valleyfield, entre lac, canal et grands espaces à vélo</div></div><div class="trow"><div class="tmeta"><b>2rem · Line height 1.2</b><span>Mobile 1.62rem · var(--text-xl) / var(--h2)</span></div><div class="tsample" style="font-size:2rem;line-height:1.2;font-weight:700">Découvrez Salaberry-de-Valleyfield, entre lac, canal et grands espaces à vélo</div></div><div class="trow"><div class="tmeta"><b>1.5rem · Line height 1.25</b><span>Mobile 1.35rem · var(--text-l) / var(--h3)</span></div><div class="tsample" style="font-size:1.5rem;line-height:1.25;font-weight:700">Découvrez Salaberry-de-Valleyfield, entre lac, canal et grands espaces à vélo</div></div><div class="trow"><div class="tmeta"><b>1.125rem · Line height 1.4</b><span>Mobile 1.125rem · var(--text-m) / var(--h4)</span></div><div class="tsample" style="font-size:1.125rem;line-height:1.4;font-weight:700">Découvrez Salaberry-de-Valleyfield, entre lac, canal et grands espaces à vélo</div></div><div class="trow"><div class="tmeta"><b>1rem · Line height 1.4</b><span>Mobile 0.9375rem · var(--text-s) / var(--h5)</span></div><div class="tsample" style="font-size:1rem;line-height:1.4;font-weight:700">Découvrez Salaberry-de-Valleyfield, entre lac, canal et grands espaces à vélo</div></div><div class="trow"><div class="tmeta"><b>0.75rem · Line height 1.4</b><span>Mobile 0.781rem · var(--text-xs) / var(--h6)</span></div><div class="tsample" style="font-size:0.75rem;line-height:1.4;font-weight:700">Découvrez Salaberry-de-Valleyfield, entre lac, canal et grands espaces à vélo</div></div>
+<h2 class="sec">Tailles de texte — Neulis Sans</h2>
+<div class="trow"><div class="tmeta"><b>2.667rem</b><span>Mobile 1.944rem · Line height 1.1 · var(--text-xxl)</span></div><div class="tsample" style="font-family:var(--text-font);font-size:2.667rem;line-height:1.1;font-weight:300">Entre le lac et le canal, Salaberry-de-Valleyfield vous accueille.</div></div><div class="trow"><div class="tmeta"><b>2rem</b><span>Mobile 1.62rem · Line height 1.2 · var(--text-xl)</span></div><div class="tsample" style="font-family:var(--text-font);font-size:2rem;line-height:1.2;font-weight:300">Entre le lac et le canal, Salaberry-de-Valleyfield vous accueille.</div></div><div class="trow"><div class="tmeta"><b>1.5rem</b><span>Mobile 1.35rem · Line height 1.25 · var(--text-l)</span></div><div class="tsample" style="font-family:var(--text-font);font-size:1.5rem;line-height:1.25;font-weight:300">Entre le lac et le canal, Salaberry-de-Valleyfield vous accueille.</div></div><div class="trow"><div class="tmeta"><b>1.125rem</b><span>Mobile 1.125rem · Line height 1.4 · var(--text-m)</span></div><div class="tsample" style="font-family:var(--text-font);font-size:1.125rem;line-height:1.4;font-weight:300">Entre le lac et le canal, Salaberry-de-Valleyfield vous accueille.</div></div><div class="trow"><div class="tmeta"><b>1rem</b><span>Mobile 0.9375rem · Line height 1.4 · var(--text-s)</span></div><div class="tsample" style="font-family:var(--text-font);font-size:1rem;line-height:1.4;font-weight:300">Entre le lac et le canal, Salaberry-de-Valleyfield vous accueille.</div></div><div class="trow"><div class="tmeta"><b>0.75rem</b><span>Mobile 0.781rem · Line height 1.4 · var(--text-xs)</span></div><div class="tsample" style="font-family:var(--text-font);font-size:0.75rem;line-height:1.4;font-weight:300">Entre le lac et le canal, Salaberry-de-Valleyfield vous accueille.</div></div>
+<h2 class="sec">Taille de titre accent — Neulis Cursive</h2>
+<div class="trow"><div class="tmeta"><b>5rem</b><span>Mobile 1.944rem · Line height 1.1 · var(--text-xxl)</span></div><div class="tsample" style="font-family:var(--cursive-font);font-size:5rem;line-height:1.1;font-weight:300">Entre le lac et le canal, Salaberry-de-Valleyfield vous accueille.</div></div>
+<h2 class="sec">Graisses</h2><div class="matrix"><div class="mcell"><div style="font-family:var(--heading-font);font-size:2.667rem;font-weight:700;line-height:1.1">Text xxl</div><small>700</small></div><div class="mcell"><div style="font-family:var(--heading-font);font-size:2rem;font-weight:700;line-height:1.2">Text xl</div><small>700</small></div><div class="mcell"><div style="font-family:var(--heading-font);font-size:1.5rem;font-weight:700;line-height:1.25">Text l</div><small>700</small></div><div class="mcell"><div style="font-family:var(--heading-font);font-size:1.125rem;font-weight:700;line-height:1.4">Text m</div><small>700</small></div><div class="mcell"><div style="font-family:var(--heading-font);font-size:1rem;font-weight:700;line-height:1.4">Text s</div><small>700</small></div><div class="mcell"><div style="font-family:var(--heading-font);font-size:0.75rem;font-weight:700;line-height:1.4">Text xs</div><small>700</small></div><div class="mcell"><div style="font-family:var(--heading-font);font-size:2.667rem;font-weight:600;line-height:1.1">Text xxl</div><small>600</small></div><div class="mcell"><div style="font-family:var(--heading-font);font-size:2rem;font-weight:600;line-height:1.2">Text xl</div><small>600</small></div><div class="mcell"><div style="font-family:var(--heading-font);font-size:1.5rem;font-weight:600;line-height:1.25">Text l</div><small>600</small></div><div class="mcell"><div style="font-family:var(--heading-font);font-size:1.125rem;font-weight:600;line-height:1.4">Text m</div><small>600</small></div><div class="mcell"><div style="font-family:var(--heading-font);font-size:1rem;font-weight:600;line-height:1.4">Text s</div><small>600</small></div><div class="mcell"><div style="font-family:var(--heading-font);font-size:0.75rem;font-weight:600;line-height:1.4">Text xs</div><small>600</small></div><div class="mcell"><div style="font-family:var(--heading-font);font-size:2.667rem;font-weight:500;line-height:1.1">Text xxl</div><small>500</small></div><div class="mcell"><div style="font-family:var(--heading-font);font-size:2rem;font-weight:500;line-height:1.2">Text xl</div><small>500</small></div><div class="mcell"><div style="font-family:var(--heading-font);font-size:1.5rem;font-weight:500;line-height:1.25">Text l</div><small>500</small></div><div class="mcell"><div style="font-family:var(--heading-font);font-size:1.125rem;font-weight:500;line-height:1.4">Text m</div><small>500</small></div><div class="mcell"><div style="font-family:var(--heading-font);font-size:1rem;font-weight:500;line-height:1.4">Text s</div><small>500</small></div><div class="mcell"><div style="font-family:var(--heading-font);font-size:0.75rem;font-weight:500;line-height:1.4">Text xs</div><small>500</small></div><div class="mcell"><div style="font-family:var(--heading-font);font-size:2.667rem;font-weight:400;line-height:1.1">Text xxl</div><small>400</small></div><div class="mcell"><div style="font-family:var(--heading-font);font-size:2rem;font-weight:400;line-height:1.2">Text xl</div><small>400</small></div><div class="mcell"><div style="font-family:var(--heading-font);font-size:1.5rem;font-weight:400;line-height:1.25">Text l</div><small>400</small></div><div class="mcell"><div style="font-family:var(--heading-font);font-size:1.125rem;font-weight:400;line-height:1.4">Text m</div><small>400</small></div><div class="mcell"><div style="font-family:var(--heading-font);font-size:1rem;font-weight:400;line-height:1.4">Text s</div><small>400</small></div><div class="mcell"><div style="font-family:var(--heading-font);font-size:0.75rem;font-weight:400;line-height:1.4">Text xs</div><small>400</small></div><div class="mcell"><div style="font-family:var(--heading-font);font-size:2.667rem;font-weight:300;line-height:1.1">Text xxl</div><small>300</small></div><div class="mcell"><div style="font-family:var(--heading-font);font-size:2rem;font-weight:300;line-height:1.2">Text xl</div><small>300</small></div><div class="mcell"><div style="font-family:var(--heading-font);font-size:1.5rem;font-weight:300;line-height:1.25">Text l</div><small>300</small></div><div class="mcell"><div style="font-family:var(--heading-font);font-size:1.125rem;font-weight:300;line-height:1.4">Text m</div><small>300</small></div><div class="mcell"><div style="font-family:var(--heading-font);font-size:1rem;font-weight:300;line-height:1.4">Text s</div><small>300</small></div><div class="mcell"><div style="font-family:var(--heading-font);font-size:0.75rem;font-weight:300;line-height:1.4">Text xs</div><small>300</small></div></div>
+</section>
+
+<!-- ===== Couleurs ===== -->
+<section class="frame" id="colors">
+<h1 class="page">Palette de couleurs</h1><p class="intro">Palette de Destination Valleyfield. Chaque couleur génère une échelle de nuances (ultra-light → ultra-dark + hover) à teinte et saturation constantes. Marine, Océan et Poudre forment le socle; Cyclisme (lime) et Local (rouge) servent d'accents de catégorie.</p>
+<h2 class="sec" style="margin-top:0;border:0;padding:0">Marque</h2>
+<div class="cgrid"><div class="ccard"><div class="cbase" style="background:var(--primary);color:#fff"><div class="cname">Primary <span style='opacity:.6;font-weight:400;font-size:1.5rem'>· Marine</span></div><div class="cvar">var(--primary)</div><div class="cval">HSL&nbsp;214°, 63%, 19% &nbsp;|&nbsp; HEX&nbsp;#122C4F</div></div><div class="shades"><div class="shade" style="background:var(--primary-ultra-light);color:var(--base)"><span>Ultra Light</span><small>#EAF1FA</small></div><div class="shade" style="background:var(--primary-light);color:var(--base)"><span>Light</span><small>#C1D6F1</small></div><div class="shade" style="background:var(--primary-semi-light);color:var(--base)"><span>Semi Light</span><small>#82ACE3</small></div><div class="shade" style="background:var(--primary-semi-dark);color:#fff"><span>Semi Dark</span><small>#215291</small></div><div class="shade" style="background:var(--primary-dark);color:#fff"><span>Dark</span><small>#15335B</small></div><div class="shade" style="background:var(--primary-ultra-dark);color:#fff"><span>Ultra Dark</span><small>#09172A</small></div><div class="shade" style="background:var(--primary-hover);color:#fff"><span>Hover</span><small>#0B1C32</small></div></div></div><div class="ccard"><div class="cbase" style="background:var(--secondary);color:#fff"><div class="cname">Secondary <span style='opacity:.6;font-weight:400;font-size:1.5rem'>· Océan</span></div><div class="cvar">var(--secondary)</div><div class="cval">HSL&nbsp;211°, 55%, 48% &nbsp;|&nbsp; HEX&nbsp;#3778BE</div></div><div class="shades"><div class="shade" style="background:var(--secondary-ultra-light);color:var(--base)"><span>Ultra Light</span><small>#EBF2F9</small></div><div class="shade" style="background:var(--secondary-light);color:var(--base)"><span>Light</span><small>#C4D8EE</small></div><div class="shade" style="background:var(--secondary-semi-light);color:var(--base)"><span>Semi Light</span><small>#88B1DD</small></div><div class="shade" style="background:var(--secondary-semi-dark);color:#fff"><span>Semi Dark</span><small>#28588A</small></div><div class="shade" style="background:var(--secondary-dark);color:#fff"><span>Dark</span><small>#193757</small></div><div class="shade" style="background:var(--secondary-ultra-dark);color:#fff"><span>Ultra Dark</span><small>#0B1928</small></div><div class="shade" style="background:var(--secondary-hover);color:#fff"><span>Hover</span><small>#2E649E</small></div></div></div><div class="ccard"><div class="cbase" style="background:var(--tertiary);color:var(--base)"><div class="cname">Tertiary <span style='opacity:.6;font-weight:400;font-size:1.5rem'>· Poudre</span></div><div class="cvar">var(--tertiary)</div><div class="cval">HSL&nbsp;186°, 50%, 79% &nbsp;|&nbsp; HEX&nbsp;#AFDFE4</div></div><div class="shades"><div class="shade" style="background:var(--tertiary-ultra-light);color:var(--base)"><span>Ultra Light</span><small>#ECF7F9</small></div><div class="shade" style="background:var(--tertiary-light);color:var(--base)"><span>Light</span><small>#C6E8EC</small></div><div class="shade" style="background:var(--tertiary-semi-light);color:var(--base)"><span>Semi Light</span><small>#8CD1D9</small></div><div class="shade" style="background:var(--tertiary-semi-dark);color:#fff"><span>Semi Dark</span><small>#2D7D86</small></div><div class="shade" style="background:var(--tertiary-dark);color:#fff"><span>Dark</span><small>#1C4F54</small></div><div class="shade" style="background:var(--tertiary-ultra-dark);color:#fff"><span>Ultra Dark</span><small>#0D2426</small></div><div class="shade" style="background:var(--tertiary-hover);color:var(--base)"><span>Hover</span><small>#90D3DA</small></div></div></div><div class="ccard"><div class="cbase" style="background:var(--accent);color:#fff"><div class="cname">Accent <span style='opacity:.6;font-weight:400;font-size:1.5rem'>· Cyclisme</span></div><div class="cvar">var(--accent)</div><div class="cval">HSL&nbsp;74°, 61%, 61% &nbsp;|&nbsp; HEX&nbsp;#BCD85F</div></div><div class="shades"><div class="shade" style="background:var(--accent-ultra-light);color:var(--base)"><span>Ultra Light</span><small>#F6FAEA</small></div><div class="shade" style="background:var(--accent-light);color:var(--base)"><span>Light</span><small>#E5F0C1</small></div><div class="shade" style="background:var(--accent-semi-light);color:var(--base)"><span>Semi Light</span><small>#CBE184</small></div><div class="shade" style="background:var(--accent-semi-dark);color:#fff"><span>Semi Dark</span><small>#769023</small></div><div class="shade" style="background:var(--accent-dark);color:#fff"><span>Dark</span><small>#4A5A16</small></div><div class="shade" style="background:var(--accent-ultra-dark);color:#fff"><span>Ultra Dark</span><small>#22290A</small></div><div class="shade" style="background:var(--accent-hover);color:#fff"><span>Hover</span><small>#AED03E</small></div></div></div></div>
+<h2 class="sec">Base &amp; neutral</h2>
+<div class="cgrid"><div class="ccard"><div class="cbase" style="background:var(--base);color:#fff"><div class="cname">Base <span style='opacity:.6;font-weight:400;font-size:1.5rem'>· Texte</span></div><div class="cvar">var(--base)</div><div class="cval">HSL&nbsp;214°, 40%, 15% &nbsp;|&nbsp; HEX&nbsp;#172436</div></div><div class="shades"><div class="shade" style="background:var(--base-ultra-light);color:var(--base)"><span>Ultra Light</span><small>#EDF2F7</small></div><div class="shade" style="background:var(--base-light);color:var(--base)"><span>Light</span><small>#C9D7E8</small></div><div class="shade" style="background:var(--base-semi-light);color:var(--base)"><span>Semi Light</span><small>#94AED1</small></div><div class="shade" style="background:var(--base-semi-dark);color:#fff"><span>Semi Dark</span><small>#36547D</small></div><div class="shade" style="background:var(--base-dark);color:#fff"><span>Dark</span><small>#22354F</small></div><div class="shade" style="background:var(--base-ultra-dark);color:#fff"><span>Ultra Dark</span><small>#0F1824</small></div><div class="shade" style="background:var(--base-hover);color:#fff"><span>Hover</span><small>#0E1620</small></div></div></div><div class="ccard"><div class="cbase" style="background:var(--neutral);color:#fff"><div class="cname">Neutral <span style='opacity:.6;font-weight:400;font-size:1.5rem'>· Gris</span></div><div class="cvar">var(--neutral)</div><div class="cval">HSL&nbsp;212°, 14%, 45% &nbsp;|&nbsp; HEX&nbsp;#637283</div></div><div class="shades"><div class="shade" style="background:var(--neutral-ultra-light);color:var(--base)"><span>Ultra Light</span><small>#F0F2F4</small></div><div class="shade" style="background:var(--neutral-light);color:var(--base)"><span>Light</span><small>#D3D8DE</small></div><div class="shade" style="background:var(--neutral-semi-light);color:var(--base)"><span>Semi Light</span><small>#A8B2BD</small></div><div class="shade" style="background:var(--neutral-semi-dark);color:#fff"><span>Semi Dark</span><small>#4D5866</small></div><div class="shade" style="background:var(--neutral-dark);color:#fff"><span>Dark</span><small>#303840</small></div><div class="shade" style="background:var(--neutral-ultra-dark);color:#fff"><span>Ultra Dark</span><small>#16191D</small></div><div class="shade" style="background:var(--neutral-hover);color:#fff"><span>Hover</span><small>#515D6C</small></div></div></div></div>
+<div class="bw">
+<div class="bwc" style="background:var(--white)"><b style="font-size:2.4rem;font-family:var(--heading-font);color:var(--primary)">White</b><span>var(--white)</span><span>HEX #FFFFFF</span></div>
+<div class="bwc" style="background:var(--black);color:#fff"><b style="font-size:2.4rem;font-family:var(--heading-font)">Black</b><span>var(--black)</span><span>HEX #000000</span></div>
+</div>
+<h2 class="sec">États</h2>
+<div class="cgrid"><div class="ccard"><div class="cbase" style="background:var(--success);color:#fff"><div class="cname">Success</div><div class="cvar">var(--success)</div><div class="cval">HSL&nbsp;145°, 55%, 40% &nbsp;|&nbsp; HEX&nbsp;#2E9E5D</div></div><div class="shades"><div class="shade" style="background:var(--success-ultra-light);color:var(--base)"><span>Ultra Light</span><small>#EBF9F1</small></div><div class="shade" style="background:var(--success-light);color:var(--base)"><span>Light</span><small>#C4EED5</small></div><div class="shade" style="background:var(--success-semi-light);color:var(--base)"><span>Semi Light</span><small>#88DDAB</small></div><div class="shade" style="background:var(--success-semi-dark);color:#fff"><span>Semi Dark</span><small>#288A51</small></div><div class="shade" style="background:var(--success-dark);color:#fff"><span>Dark</span><small>#195733</small></div><div class="shade" style="background:var(--success-ultra-dark);color:#fff"><span>Ultra Dark</span><small>#0B2817</small></div><div class="shade" style="background:var(--success-hover);color:#fff"><span>Hover</span><small>#257E4A</small></div></div></div><div class="ccard"><div class="cbase" style="background:var(--warning);color:#fff"><div class="cname">Warning</div><div class="cvar">var(--warning)</div><div class="cval">HSL&nbsp;38°, 95%, 55% &nbsp;|&nbsp; HEX&nbsp;#F9A91F</div></div><div class="shades"><div class="shade" style="background:var(--warning-ultra-light);color:var(--base)"><span>Ultra Light</span><small>#FEF5E6</small></div><div class="shade" style="background:var(--warning-light);color:var(--base)"><span>Light</span><small>#FDE2B4</small></div><div class="shade" style="background:var(--warning-semi-light);color:var(--base)"><span>Semi Light</span><small>#FBC66A</small></div><div class="shade" style="background:var(--warning-semi-dark);color:#fff"><span>Semi Dark</span><small>#AE7004</small></div><div class="shade" style="background:var(--warning-dark);color:#fff"><span>Dark</span><small>#6D4603</small></div><div class="shade" style="background:var(--warning-ultra-dark);color:#fff"><span>Ultra Dark</span><small>#322001</small></div><div class="shade" style="background:var(--warning-hover);color:#fff"><span>Hover</span><small>#EA9606</small></div></div></div><div class="ccard"><div class="cbase" style="background:var(--danger);color:#fff"><div class="cname">Danger <span style='opacity:.6;font-weight:400;font-size:1.5rem'>· Local</span></div><div class="cvar">var(--danger)</div><div class="cval">HSL&nbsp;359°, 85%, 59% &nbsp;|&nbsp; HEX&nbsp;#EF3E41</div></div><div class="shades"><div class="shade" style="background:var(--danger-ultra-light);color:var(--base)"><span>Ultra Light</span><small>#FDE7E8</small></div><div class="shade" style="background:var(--danger-light);color:var(--base)"><span>Light</span><small>#F9B8B9</small></div><div class="shade" style="background:var(--danger-semi-light);color:var(--base)"><span>Semi Light</span><small>#F47174</small></div><div class="shade" style="background:var(--danger-semi-dark);color:#fff"><span>Semi Dark</span><small>#A50D10</small></div><div class="shade" style="background:var(--danger-dark);color:#fff"><span>Dark</span><small>#68080A</small></div><div class="shade" style="background:var(--danger-ultra-dark);color:#fff"><span>Ultra Dark</span><small>#2F0405</small></div><div class="shade" style="background:var(--danger-hover);color:#fff"><span>Hover</span><small>#EC181B</small></div></div></div><div class="ccard"><div class="cbase" style="background:var(--info);color:#fff"><div class="cname">Info</div><div class="cvar">var(--info)</div><div class="cval">HSL&nbsp;196°, 72%, 47% &nbsp;|&nbsp; HEX&nbsp;#22A0CE</div></div><div class="shades"><div class="shade" style="background:var(--info-ultra-light);color:var(--base)"><span>Ultra Light</span><small>#E9F7FB</small></div><div class="shade" style="background:var(--info-light);color:var(--base)"><span>Light</span><small>#BDE6F4</small></div><div class="shade" style="background:var(--info-semi-light);color:var(--base)"><span>Semi Light</span><small>#7BCCEA</small></div><div class="shade" style="background:var(--info-semi-dark);color:#fff"><span>Semi Dark</span><small>#19779A</small></div><div class="shade" style="background:var(--info-dark);color:#fff"><span>Dark</span><small>#104B60</small></div><div class="shade" style="background:var(--info-ultra-dark);color:#fff"><span>Ultra Dark</span><small>#07222C</small></div><div class="shade" style="background:var(--info-hover);color:#fff"><span>Hover</span><small>#1C85AB</small></div></div></div></div>
+<h2 class="sec">Espacements</h2>
+<div class="srow"><div class="sbar" style="width:13.33px;height:13.33px"></div><div><b>Space XS — 13.33 px</b><span>var(--space-xs)</span></div></div><div class="srow"><div class="sbar" style="width:20px;height:20px"></div><div><b>Space S — 20 px</b><span>var(--space-s)</span></div></div><div class="srow"><div class="sbar" style="width:30px;height:30px"></div><div><b>Space M — 30 px</b><span>var(--space-m)</span></div></div><div class="srow"><div class="sbar" style="width:45px;height:45px"></div><div><b>Space L — 45 px</b><span>var(--space-l)</span></div></div><div class="srow"><div class="sbar" style="width:67.5px;height:67.5px"></div><div><b>Space XL — 67.5 px</b><span>var(--space-xl)</span></div></div><div class="srow"><div class="sbar" style="width:101.25px;height:101.25px"></div><div><b>Space XXL — 101.25 px</b><span>var(--space-xxl)</span></div></div>
+<h2 class="sec">Rayons de bordure</h2><div class="rgrid"><div class="rcell"><div class="rbox" style="border-radius:var(--radius-xs)"></div><b>Radius XS</b><span>4px · var(--radius-xs)</span></div><div class="rcell"><div class="rbox" style="border-radius:var(--radius-s)"></div><b>Radius S</b><span>6px · var(--radius-s)</span></div><div class="rcell"><div class="rbox" style="border-radius:var(--radius-m)"></div><b>Radius M</b><span>9px · var(--radius-m)</span></div><div class="rcell"><div class="rbox" style="border-radius:var(--radius-l)"></div><b>Radius L</b><span>14px · var(--radius-l)</span></div><div class="rcell"><div class="rbox" style="border-radius:var(--radius-xl)"></div><b>Radius XL</b><span>20px · var(--radius-xl)</span></div><div class="rcell"><div class="rbox" style="border-radius:var(--radius-xxl)"></div><b>Radius XXL</b><span>30px · var(--radius-xxl)</span></div><div class="rcell"><div class="rbox" style="border-radius:var(--radius-circle)"></div><b>Radius CIRCLE</b><span>50% · var(--radius-circle)</span></div></div>
+</section>
